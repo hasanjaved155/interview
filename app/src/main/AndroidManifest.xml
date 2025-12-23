@@ -25,7 +25,9 @@
             android:name="com.example.service.MyStartedService"
             android:enabled="true"
             android:exported="false" />
-
+        <activity
+            android:name="com.example.fragments.FlowExampleActivity"
+            android:exported="true" />
     </application>
 
 </manifest>

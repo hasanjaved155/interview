@@ -5,6 +5,7 @@ import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
+import com.example.fragments.FlowExampleActivity
 import com.example.service.MyStartedService
 
 class MainActivity : AppCompatActivity() {
@@ -15,6 +16,7 @@ class MainActivity : AppCompatActivity() {
 
         val startBtn: Button = findViewById(R.id.startServiceBtn)
         val stopBtn: Button = findViewById(R.id.stopServiceBtn)
+        val flowExampleBtn: Button = findViewById(R.id.flowExampleBtn)
 
         // Start Service
         startBtn.setOnClickListener {
@@ -26,6 +28,12 @@ class MainActivity : AppCompatActivity() {
         stopBtn.setOnClickListener {
             val intent = Intent(this, MyStartedService::class.java)
             stopService(intent)
+        }
+
+        // Launch Flow Examples
+        flowExampleBtn.setOnClickListener {
+            val intent = Intent(this, FlowExampleActivity::class.java)
+            startActivity(intent)
         }
 //        val fragment = MyFragment()
 //        supportFragmentManager.beginTransaction()

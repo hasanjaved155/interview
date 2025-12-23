@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cart_items_count">Cart Items: %1$d</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="ecommerce_example">E-commerce Example (StateFlow)</string>
+    <string name="weather_updates">Weather Updates (StateFlow)</string>
+    <string name="loading_temperature">Loading temperature…</string>
+    <string name="social_media_notifications">Social Media Notifications (SharedFlow)</string>
+    <string name="simulate_notification">Simulate Notification</string>
+    <string name="chat_messages">Chat Messages (SharedFlow)</string>
+    <string name="chat_messages_hint">Chat Messages will appear here</string>
+    <string name="send_test_message">Send Test Message</string>
+    <string name="new_friend_request">New friend request from John!</string>
+    <string name="test_chat_message">Hey! How are you?</string>
+</resources>
+
